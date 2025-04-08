@@ -6,7 +6,9 @@ Our driving programs are flexible and designed to fit your schedule. We understa
 
 ## Tractor Trailer Driving Lessons for a New Career
 Interested in starting a career in trucking? You can now Learn Tractor Trailer Driving in Richmond Hill NY at VP’s Driving School. Our certified instructors have real-world experience and provide step-by-step training to help you master the skills needed to handle large commercial vehicles safely and efficiently.
+
 **Our tractor trailer training covers:**
+
 Pre-trip inspections
 Safe highway driving
 Backing and turning techniques
